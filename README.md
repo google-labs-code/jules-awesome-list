@@ -10,15 +10,18 @@
   <a href="#contributing">Contribute</a>
 </div>
 
+> [!TIP]
+> Replace placeholders in curly braces (e.g., `{a specific}`) with your actual file names, function names, or context to get the best results from Jules.
+
 ---
 
 ## Table of Contents
 
-- [Table of Contents](#table-of-contents)
 - [Everyday Dev Tasks](#everyday-dev-tasks)
 - [Debugging](#debugging)
 - [Documentation](#documentation)
 - [Testing](#testing)
+- [Security](#security)
 - [Package Management](#package-management)
 - [AI-Native Tasks](#ai-native-tasks)
 - [Context](#context)
@@ -118,6 +121,37 @@
 
 
 
+## Security
+
+- `// Scan this file for hardcoded secrets or API keys...`
+  <sub>Critical for preventing accidental credential leaks.</sub>
+
+- `// Identify potential SQL injection vulnerabilities in this code...`
+  <sub>Improves database security by finding unsanitized inputs.</sub>
+
+- `// Audit this dependency list for known vulnerabilities...`
+  <sub>Useful for identifying risky third-party packages.</sub>
+
+- `// Add input validation and sanitization to this function...`
+  <sub>Prevents XSS and other injection attacks.</sub>
+
+- `// Suggest security headers for this Express app...`
+  <sub>Improves browser-side security (CSP, HSTS, etc.).</sub>
+
+- `// Implement rate limiting for this login endpoint...`
+  <sub>Protects against brute-force attacks.</sub>
+
+- `// Identify potential Path Traversal vulnerabilities in this file processing logic...`
+  <sub>Ensures users cannot access unauthorized files on the server.</sub>
+
+- `// Identify potential Command Injection vulnerabilities in this code...`
+  <sub>Detects unsanitized inputs passed to system shell commands to prevent unauthorized command execution.</sub>
+
+- `// Review this LLM integration for Prompt Injection and Insecure Output Handling...`
+  <sub>Secures AI-native applications by preventing malicious system-prompt overrides and unescaped LLM output execution.</sub>
+
+
+
 ## Package Management
 
 - `// Upgrade my linter and autofix breaking config changes`
@@ -189,6 +223,8 @@
 - `// Turn this tool into a GitHub App`
   <sub>Reusable, platform-integrated tools.</sub>
 
+
+
 ## Start from Scratch
 
 - `// What's going on in this repo?`
@@ -216,4 +252,4 @@
 Your contributions are welcome! Add new prompts, fix formatting, or suggest categories.
 
 - 📄 [Contributing Guide](contributing.md)
-- 🪄 Open a [Pull Request](https://github.com/YOUR_REPO/pulls)
+- 🪄 Open a [Pull Request](https://github.com/google-labs-code/jules-awesome-list/pulls)
